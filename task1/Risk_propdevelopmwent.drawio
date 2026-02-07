@@ -1,0 +1,521 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 YaBrowser/25.2.0.0 Safari/537.36" version="29.2.4">
+  <diagram name="Страница-1" id="5qBfqgvThfRs8h4RIGfx">
+    <mxGraphModel dx="3633" dy="1629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tdJpUykBpUhP-lRy06wN-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="-810" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="-810" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-7" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="tdJpUykBpUhP-lRy06wN-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-8" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-9" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-10" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="tdJpUykBpUhP-lRy06wN-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: start; white-space-collapse: preserve;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;Безопасность данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="136" x="354" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-13" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-15" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Публичные данные" vertex="1">
+          <mxGeometry height="80" width="120" x="160" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-66" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-107" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;b style=&quot;font-family: &amp;quot;Liberation Sans&amp;quot;; font-size: x-small; text-align: -webkit-left;&quot;&gt;Внутренние даннные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="550" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-111" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-147" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-130">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font face=&quot;Liberation Sans&quot; size=&quot;1&quot;&gt;&lt;b&gt;Конфиденциальные данные&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="550" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-168" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-150">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-189" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-171">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Liberation Sans&quot; size=&quot;1&quot;&gt;&lt;b&gt;Секретные данные&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="160" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-26" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-50" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Информация о продаваемых объектах с витрины" vertex="1">
+          <mxGeometry height="80" width="140" x="-10" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-63" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Информация об управляющих компаниях" vertex="1">
+          <mxGeometry height="80" width="120" x="-10" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-32" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-38" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средний&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;Эти данные публикуются в публичном пространстве&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve-breaks;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot; style=&quot;font-size: 10px;&quot;&gt;При потере всех данных витрина будет пустовать и это может привести к потере продаж&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot; style=&quot;font-size: 10px;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve-breaks;&quot;&gt;Указание некорректных данных может вести к потере продаж&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Указание некорректных данных может вести к потере продаж&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Со временем данные все еще могут быть интересны для сравнения объектов между собой&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-41" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-240" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-47" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средний&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-430" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;Эти данные публикуются в публичном пространстве&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve-breaks;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot; style=&quot;font-size: 10px;&quot;&gt;При потере данных могут будет остановлена работа с их API для оплаты услуг&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Собственники не смогут оплачивать услуги необходимым им компаниям&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;У собственников будут проблемы с получением актуальной информации и использованием услуг УК&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Со временем данные не должны устаревать, риски возникают только если у собственника меняется УК&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-790" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-109" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-65" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-65" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Подробная информация об объектах недвижимости (наличие, цены, скидки)" vertex="1">
+          <mxGeometry height="80" width="180" x="670" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-108" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="870" y="384.8823529411766" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-67" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Логи работы системы" vertex="1">
+          <mxGeometry height="90" width="180" x="670" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;direction=west;flipV=1;flipH=0;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="870" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="910" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="910" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="910" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="910" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="910" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-76" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1091" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1091" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-79" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1091" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-80" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1091" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1091" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;Данные могут предоставляться индивидуально и могут быть раскрыты ненужные скидки или зарезервированные объекты&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1260" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve-breaks;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot; style=&quot;font-size: 10px;&quot;&gt;Ведет к невозможности проводить онлайн сделку&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1260" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ведет к ошибкам при выполнении онлайн сделки&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1260" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-85" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ведет к ошибкам при выполнении онлайн сделки&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1260" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-86" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Могут возникнуть ошибки при измении цены или наличия объекта для ондайн сделки&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1260" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-89" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;direction=west;flipV=1;flipH=0;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="871" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="911" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-91" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="911" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="911" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-93" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="911" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="911" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-95" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1092" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1092" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-97" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;низкая&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1092" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-98" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1092" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1092" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-100" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;Могут быть восстановлены алгоритмы работы программы&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1261" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Невозможность работы диагностики проблем в системе&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1261" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-102" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Может заблокировать работы в разработке системы&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1261" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-103" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Может заблокировать работы в разработке системы&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1261" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-104" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Естестынный процесс протухания логов&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1261" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-128" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-112">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-110" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Перс данные пользователей&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="710" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-112" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;direction=west;flipV=1;flipH=0;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="880" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-113" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-114" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-115" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-116" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-117" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-118" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-119" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-120" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-121" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-122" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-123" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-size: 10px;&quot;&gt;Репутационные и законодательные риски&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-124" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Сбои в работе продаж и оплаты жкх&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-125" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ошибки при сделке&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-126" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Качественность данных не подтверждается&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-127" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Риски при подаче документов в гос органы&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-129" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-131">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-130" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Бронирования объектов и онлайн показы" vertex="1">
+          <mxGeometry height="80" width="120" x="710" y="1055" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-131" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;direction=west;flipV=1;flipH=0;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="880" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-132" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-133" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-134" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-135" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-136" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="920" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-137" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-138" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокая&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-139" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-140" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=west;flipV=1;flipH=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средняя&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1101" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-142" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Репутационные и законодательные риски&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-143" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Риски потери продаж&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-144" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ошибки при сделке и предложении клиенту&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-145" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ошибки при сделке и предложении клиенту&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-146" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;direction=west;flipV=1;flipH=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ошибки при сделке и предложении клиенту&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="1270" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="-800" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-149" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-150" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-148">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-150" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Платежные данные клиентов" vertex="1">
+          <mxGeometry height="80" width="130" x="-10" y="795" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-151" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-152" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-153" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-154" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-160">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-154" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-155" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-156" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-157" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-158" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-159" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-165">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-160" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-161" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;низкий&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-162" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-163" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Возможные финансовые потери&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-164" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve-breaks;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot; style=&quot;font-size: 10px;&quot;&gt;Данные могут не храниться в системе&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-165" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Финансовые риски перевода средств не по назначению&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-166" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Ошибка может повлечь к оклоненным транзакциям&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-167" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Проблемы могут возникнуть на момен оплаты&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-169" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="230" width="760" x="-800" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-170" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-171" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-169">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-171" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Финансовые данные компании" vertex="1">
+          <mxGeometry height="80" width="130" x="-10" y="1055" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-172" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;утечка данных&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-173" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;потеря&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-174" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-175" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-181">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-175" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;искажение&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-176" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;некачественные&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-177" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255));&quot;&gt;обесценивание&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(214, 214, 214), rgb(255, 255, 255)); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: left; white-space-collapse: preserve-breaks; background-color: transparent;&quot;&gt;&amp;nbsp;данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-230" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-178" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-179" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;средний&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-180" edge="1" parent="1" source="tdJpUykBpUhP-lRy06wN-181" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="tdJpUykBpUhP-lRy06wN-186">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-181" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;высокий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-182" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;средний&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-183" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;низкий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-420" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-184" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Раскрытие финансовых данных компании, потеря преимущества у конкурентов&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-185" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); white-space-collapse: preserve-breaks;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot; style=&quot;font-size: 10px;&quot;&gt;Штрафы при предоставлении отчетов&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-186" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Уголовная ответственность за предоставление ложных данных&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-187" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Штрафы при предоставлении отчетов&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="tdJpUykBpUhP-lRy06wN-188" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font face=&quot;YS Text, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 10px; white-space-collapse: preserve-breaks;&quot;&gt;Актуальность данных не поддерживается&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="320" x="-780" y="1150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

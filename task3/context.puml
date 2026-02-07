@@ -1,0 +1,21 @@
+@startuml
+!include ../C4/C4_Context.puml
+Person(customer, "Клиент")
+
+
+System_Boundary(system_bank, "Группа сервисов ЖКУ") {
+    System(app, "Приложение для собственников", $descr="Account operations")
+}
+
+System_Ext(phone, "Домофон")
+System_Ext(gates, "Шлагбаум")
+
+Rel(customer, app, "Регистрация домофона и номера авто", "https")
+
+Rel(gates, app, "Проверка номера авто", "https")
+Rel(phone, app, "Проверка принадлежности домофона", "https")
+
+Rel(customer, gates, "Номер авто", "physical")
+Rel(customer, phone, "Звонок, биометрия", "physical")
+
+@enduml
